@@ -1,4 +1,4 @@
-MODEL_DIR = joinpath(dirname(pathof(ReachabilityModels)), "..", "src/models")
+const MODEL_DIR = joinpath(dirname(pathof(ReachabilityModels)), "..", "src/models")
 
 function load_model(model::String; kwargs...)
     X0 = get(kwargs, :X0, nothing)
